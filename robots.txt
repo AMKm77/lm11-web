@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lm11.pro/sitemap.xml
