@@ -166,6 +166,11 @@ body.lista-open .index{ max-height:5000px; }
   background:#0c0c0c; display:flex; align-items:flex-end; margin-bottom:60px; overflow:hidden;
 }
 .detalle-photo img, .detalle-photo video{ width:100%; display:block; }
+/* En pantallas anchas el vídeo no se estira: se muestra a un tamaño cercano al real, nítido */
+@media (min-width:900px){
+  .detalle-photo:has(video){ background:none; }
+  .detalle-photo video{ width:min(100%,760px); height:auto; }
+}
 .detalle-photo-logo{ background:#000; justify-content:center; padding:60px 0; }
 .detalle-photo-logo img{ width:min(60vw,360px); }
 .volver{ font-family:var(--mono); font-size:13px; color:var(--dim); display:inline-block; margin-bottom:40px; }
